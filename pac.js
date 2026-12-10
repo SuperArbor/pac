@@ -1,6 +1,6 @@
 /**
  * --PACRULES--
- * Generated: Thu, 10 Dec 2026 12:20:36 +0800
+ * Generated: Thu, 10 Dec 2026 12:39:24 +0800
  * GFWList Last-Modified: Fri, 04 Dec 2026 17:44:13 +0800
  * GFWList From: https://raw.githubusercontent.com/gfwlist/gfwlist/master/gfwlist.txt
  */
