@@ -1,7 +1,7 @@
 /**
  * --PACRULES--
- * Generated: Thu, 10 Dec 2026 12:39:53 +0800
- * GFWList Last-Modified: Fri, 04 Dec 2026 17:44:13 +0800
+ * Generated: Sun, 13 Dec 2026 14:46:39 +0800
+ * GFWList Last-Modified: Fri, 11 Dec 2026 18:07:29 +0800
  * GFWList From: https://raw.githubusercontent.com/gfwlist/gfwlist/master/gfwlist.txt
  */
 
@@ -86,7 +86,8 @@ var rules = [
             ["superuser.com","DOMAIN-SUFFIX"],
             ["serverfault.com","DOMAIN-SUFFIX"],
             ["api.dler.io","DOMAIN-SUFFIX"],
-            ["beian.miit.gov.cn","DOMAIN-SUFFIX"]
+            ["beian.miit.gov.cn","DOMAIN-SUFFIX"],
+            ["coverartarchive.org","DOMAIN-SUFFIX"]
         ]
     ],
     [
@@ -1514,6 +1515,7 @@ var rules = [
             ["axureformac.com","DOMAIN-SUFFIX"],
             ["azirevpn.com","DOMAIN-SUFFIX"],
             ["azurewebsites.net","DOMAIN-KEYWORD"],
+            ["buygpt.pro","DOMAIN-SUFFIX"],
             ["boylove.cc","DOMAIN-SUFFIX"],
             ["blue-plus.net","DOMAIN-SUFFIX"],
             ["briarproject.org","DOMAIN-SUFFIX"],
@@ -1684,6 +1686,7 @@ var rules = [
             ["bvpn.com","DOMAIN-SUFFIX"],
             ["bwh1.net","DOMAIN-SUFFIX"],
             ["bypasscensorship.org","DOMAIN-SUFFIX"],
+            ["cohere.com","DOMAIN-SUFFIX"],
             ["cnyes.com","DOMAIN-SUFFIX"],
             ["cmoney.tw","DOMAIN-SUFFIX"],
             ["cmmedia.com.tw","DOMAIN-SUFFIX"],
