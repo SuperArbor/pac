@@ -1,7 +1,7 @@
 /**
  * --PACRULES--
- * Generated: Sun, 13 Dec 2026 14:46:39 +0800
- * GFWList Last-Modified: Fri, 11 Dec 2026 18:07:29 +0800
+ * Generated: Fri, 25 Dec 2026 17:38:50 +0800
+ * GFWList Last-Modified: Fri, 18 Dec 2026 21:58:24 +0800
  * GFWList From: https://raw.githubusercontent.com/gfwlist/gfwlist/master/gfwlist.txt
  */
 
@@ -13,7 +13,8 @@ var rules = [
         [],
         [
             ["edu.cn","DOMAIN-SUFFIX"],
-            ["alicdn.com","DOMAIN-SUFFIX"]
+            ["alicdn.com","DOMAIN-SUFFIX"],
+            ["filelist.io","DOMAIN-SUFFIX"]
         ],
         [
             ["copilot.com","DOMAIN-SUFFIX"],
@@ -2059,6 +2060,7 @@ var rules = [
             ["dwnews.net","DOMAIN-SUFFIX"],
             ["dynawebinc.com","DOMAIN-SUFFIX"],
             ["dysfz.cc","DOMAIN-SUFFIX"],
+            ["ehgt.org","DOMAIN-SUFFIX"],
             ["e-info.org.tw","DOMAIN-SUFFIX"],
             ["movie.eroterest.net","DOMAIN-SUFFIX"],
             ["edigest.hk","DOMAIN-SUFFIX"],
@@ -2573,6 +2575,7 @@ var rules = [
             ["hyperrate.com","DOMAIN-SUFFIX"],
             ["hypothes.is","DOMAIN-SUFFIX"],
             ["ebook.hyread.com.tw","DOMAIN-SUFFIX"],
+            ["itsacg.com","DOMAIN-SUFFIX"],
             ["ipac.global","DOMAIN-SUFFIX"],
             ["infosec.exchange","DOMAIN-SUFFIX"],
             ["investing.com","DOMAIN-SUFFIX"],
@@ -2893,6 +2896,7 @@ var rules = [
             ["lzjscript.com","DOMAIN-SUFFIX"],
             ["lzmtnews.org","DOMAIN-SUFFIX"],
             ["leonardo.ai","DOMAIN-SUFFIX"],
+            ["mobilism.org","DOMAIN-SUFFIX"],
             ["my-formosa.com.tw","DOMAIN-SUFFIX"],
             ["moneynet.com.tw","DOMAIN-SUFFIX"],
             ["master-insight.com","DOMAIN-SUFFIX"],
@@ -3067,6 +3071,7 @@ var rules = [
             ["myparagliding.com","DOMAIN-SUFFIX"],
             ["mypopescu.com","DOMAIN-SUFFIX"],
             ["myspacecdn.com","DOMAIN-SUFFIX"],
+            ["nhentai.com","DOMAIN-SUFFIX"],
             ["nextapple.com","DOMAIN-SUFFIX"],
             ["njavtv.com","DOMAIN-SUFFIX"],
             ["njav.tv","DOMAIN-SUFFIX"],
