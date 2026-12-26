@@ -1,6 +1,6 @@
 /**
  * --PACRULES--
- * Generated: Fri, 25 Dec 2026 19:50:17 +0800
+ * Generated: Sun, 27 Dec 2026 00:47:12 +0800
  * GFWList Last-Modified: Fri, 11 Dec 2026 18:07:29 +0800
  * GFWList From: https://raw.githubusercontent.com/gfwlist/gfwlist/master/gfwlist.txt
  */
@@ -14,7 +14,12 @@ var rules = [
         [
             ["edu.cn","DOMAIN-SUFFIX"],
             ["alicdn.com","DOMAIN-SUFFIX"],
-            ["filelist.io","DOMAIN-SUFFIX"]
+            ["tracker.m-team.cc","DOMAIN-SUFFIX"],
+            ["reactor.filelist.io","DOMAIN-SUFFIX"],
+            ["reactor.thefl.org","DOMAIN-SUFFIX"],
+            ["tracker.totheglory.im","DOMAIN-SUFFIX"],
+            ["tracker.open.cd","DOMAIN-SUFFIX"],
+            ["tracker.greatposterwall.com","DOMAIN-SUFFIX"]
         ],
         [
             ["copilot.com","DOMAIN-SUFFIX"],
