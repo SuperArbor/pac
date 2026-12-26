@@ -1,6 +1,6 @@
 /**
  * --PACRULES--
- * Generated: Fri, 25 Dec 2026 19:50:24 +0800
+ * Generated: Sun, 27 Dec 2026 00:47:18 +0800
  * GFWList Last-Modified: Fri, 11 Dec 2026 18:07:29 +0800
  * GFWList From: https://raw.githubusercontent.com/gfwlist/gfwlist/master/gfwlist.txt
  */
@@ -14,7 +14,12 @@ var rules = [
         [
             ".*\\.edu\\.cn",
             ".*\\.alicdn\\.com",
-            ".*\\.filelist\\.io"
+            "tracker\\.m-team\\.cc",
+            "reactor\\.filelist\\.io",
+            "reactor\\.thefl\\.org",
+            "tracker\\.totheglory\\.im",
+            "tracker\\.open\\.cd",
+            "tracker\\.greatposterwall\\.com"
         ],
         [
             "^[\\w\\-]+:\\/+(?!\\/)(?:[^\\/]+\\.)?copilot\\.com",
